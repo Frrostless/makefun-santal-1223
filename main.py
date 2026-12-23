@@ -1,3 +1,9 @@
+"""Santal at the kitchen table, beginner recipe by Lime.
+
+Champion scene: all eight notes weighed on a Sunday table at 18%;
+validation checks the 100g total and every named note.
+"""
+
 import os
 from pathlib import Path
 
