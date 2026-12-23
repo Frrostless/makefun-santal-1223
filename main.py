@@ -1,12 +1,12 @@
 import os
 from pathlib import Path
 
-TITLE = "Powder Room at Noon: 100g of Creamy Iris-Sandalwood"
-AMOUNTS = [84.00, 3.40, 2.20, 0.80, 0.25, 1.50, 0.70, 0.04, 0.90, 0.45, 0.15, 0.80, 2.40, 1.20, 0.36, 0.30, 0.25, 0.30]
+TITLE = "Green Spice, Dry Cedar: 100g at a Bold 20%"
+AMOUNTS = [80.00, 4.20, 2.00, 1.00, 0.60, 1.00, 0.08, 1.30, 0.60, 0.35, 1.40, 3.60, 1.80, 0.60, 0.30, 0.60, 0.25, 0.15, 0.17]
 EXPECTED_TOTAL = 100.00
-ENTRY = """Powder Room at Noon — a beginner Santal 33-inspired recipe, 100g batch
-WEIGH (grams): perfumer's alcohol 84.00; Sandalore (sandalwood) 3.40; Javanol (sandalwood) 2.20; Ebanol (sandalwood) 0.80; cardamom EO 0.25; alpha-ionone (iris) 1.50; methyl ionone (iris/violet) 0.70; violet leaf absolute 0.04; Ambroxan (ambrox) 0.90; Suederal (leather) 0.45; cypriol (papyrus) 0.15; Virginia cedarwood (cedar) 0.80; Iso E Super 2.40; Hedione 1.20; bergamot FCF 0.36; coumarin 0.30; vanillin 0.25; Galaxolide 0.30. Total 100.00g; concentrate 16.00g = 16%, softer for a first wear.
-MAKE: 1) Alcohol into amber glass (0.01g scale). 2) Stir Ambroxan, coumarin, vanillin till clear. 3) Add the rest, cap, shake 1 minute. 4) Macerate dark 21 days, shaking every other day; cure 48 hours more before judging — the iris needs the full three weeks.
+ENTRY = """Green Spice, Dry Cedar — a beginner Santal 33-inspired recipe, 100g batch
+WEIGH (grams): perfumer's alcohol 80.00; Sandalore (sandalwood) 4.20; Javanol (sandalwood) 2.00; Ebanol (sandalwood) 1.00; cardamom EO 0.60; alpha-ionone (iris) 1.00; violet leaf absolute 0.08; Ambroxan (ambrox) 1.30; Suederal (leather) 0.60; cypriol (papyrus) 0.35; Virginia cedarwood (cedar) 1.40; Iso E Super 3.60; Hedione 1.80; bergamot FCF 0.60; elemi 0.30; Haitian vetiver 0.60; coumarin 0.25; vanillin 0.15; Galaxolide 0.17. Total 100.00g; concentrate 20.00g = 20%, bold — one spray to start.
+MAKE: 1) Alcohol into amber glass (0.01g scale). 2) Stir Ambroxan, coumarin, vanillin till clear. 3) Add base and heart, cardamom/violet last; shake 1 minute. 4) Macerate dark 14 days, shaking daily; cure 7 more days. Strip-test at day 7 and 21.
 PATCH-TEST WARNING: pea-size dab inside the elbow, wait 24 hours before wider use; stop if red/hot/itchy. Avoid eyes/broken skin; flammable."""
 
 def main():
